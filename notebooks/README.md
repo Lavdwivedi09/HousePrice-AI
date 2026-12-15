@@ -1,0 +1,1 @@
+For reproducible training and generated reports, use `python -m ml.train` from the project root. The pipeline code is maintained in `ml/` so training and inference share identical preprocessing.

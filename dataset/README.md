@@ -1,0 +1,1 @@
+Place the official Kaggle `train.csv`, `test.csv`, and `data_description.txt` here. Dataset download is intentionally user-authorized because Kaggle requires login and competition-rule acceptance. See `DATASET_SOURCE.md`.
